@@ -1,7 +1,7 @@
 # Split HTML
 
 ## Description
-Split HTML is a simple python script that splits a HTML file into multiple files based on the max number of words per file. This is useful for creating multiple HTML files for ChatGPT to read from. It can also create markdown files form the HTML file.
+Split HTML is a simple python script that splits an HTML file into multiple files based on the max number of words per file. This is useful for creating multiple HTML files for ChatGPT to read from. It can also create markdown files from the HTML file.
 
 ## Usage
 ```
